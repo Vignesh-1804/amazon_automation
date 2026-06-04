@@ -1,0 +1,1025 @@
+2026-06-04 12:39:24.886 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 12:39:24.895 [main] INFO  utils.LoggerUtils - Test context started: All Tests
+2026-06-04 12:39:25.090 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_123924.html
+2026-06-04 12:39:25.154 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: clearAllFilters
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: clearAllFilters
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: combineFilterAndSort
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: combineFilterAndSort
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: filterByBrandPhilips
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: filterByBrandPhilips
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: filterByBrandPrestige
+2026-06-04 12:39:25.166 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: filterByBrandPrestige
+2026-06-04 12:39:25.173 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: filterByPrice
+2026-06-04 12:39:25.173 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: filterByPrice
+2026-06-04 12:39:25.173 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: filterByStarRating
+2026-06-04 12:39:25.173 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: filterByStarRating
+2026-06-04 12:39:25.177 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: sortByAvgCustomerReview
+2026-06-04 12:39:25.178 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: sortByAvgCustomerReview
+2026-06-04 12:39:25.180 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: sortByNewestArrivals
+2026-06-04 12:39:25.180 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: sortByNewestArrivals
+2026-06-04 12:39:25.182 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: sortPriceHighToLow
+2026-06-04 12:39:25.183 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: sortPriceHighToLow
+2026-06-04 12:39:25.186 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: sortPriceLowToHigh
+2026-06-04 12:39:25.186 [TestNG-test=All Tests-2] WARN  utils.LoggerUtils - Test skipped: sortPriceLowToHigh
+2026-06-04 12:39:25.188 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: browserBackAfterSearch
+2026-06-04 12:39:25.206 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Test failed: browserBackAfterSearch
+2026-06-04 12:39:25.206 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+2026-06-04 12:39:25.218 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Test failed: browserBackAfterSearch
+2026-06-04 12:39:25.218 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:39:25.222 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: openFirstProduct
+2026-06-04 12:39:25.223 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: openFirstProduct
+2026-06-04 12:39:25.224 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyAddToCartButton
+2026-06-04 12:39:25.225 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyAddToCartButton
+2026-06-04 12:39:25.232 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyBreadcrumbNavigation
+2026-06-04 12:39:25.233 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyBreadcrumbNavigation
+2026-06-04 12:39:25.235 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyCustomerReviewsSection
+2026-06-04 12:39:25.236 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyCustomerReviewsSection
+2026-06-04 12:39:25.238 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyPriceOnProductPage
+2026-06-04 12:39:25.240 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyPriceOnProductPage
+2026-06-04 12:39:25.243 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyProductDescription
+2026-06-04 12:39:25.244 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyProductDescription
+2026-06-04 12:39:25.247 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 12:39:25.247 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyProductImagesLoad
+2026-06-04 12:39:25.249 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: verifyProductTitle
+2026-06-04 12:39:25.251 [TestNG-test=All Tests-3] WARN  utils.LoggerUtils - Test skipped: verifyProductTitle
+2026-06-04 12:39:25.252 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: searchCaseInsensitive
+2026-06-04 12:39:25.263 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Test failed: searchCaseInsensitive
+2026-06-04 12:39:25.264 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+2026-06-04 12:39:25.265 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Test failed: searchCaseInsensitive
+2026-06-04 12:39:25.265 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:39:25.268 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: navigateBackToPage1
+2026-06-04 12:39:25.270 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: navigateBackToPage1
+2026-06-04 12:39:25.271 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: navigateToPage2
+2026-06-04 12:39:25.328 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: navigateToPage2
+2026-06-04 12:39:25.330 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifyPaginationLinksExist
+2026-06-04 12:39:25.331 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifyPaginationLinksExist
+2026-06-04 12:39:25.332 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifyPricesDisplayed
+2026-06-04 12:39:25.333 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifyPricesDisplayed
+2026-06-04 12:39:25.333 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 12:39:25.334 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifyProductImagesLoad
+2026-06-04 12:39:25.335 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifyProductNamesRelevant
+2026-06-04 12:39:25.335 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifyProductNamesRelevant
+2026-06-04 12:39:25.338 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifySponsoredProductsLabeled
+2026-06-04 12:39:25.339 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifySponsoredProductsLabeled
+2026-06-04 12:39:25.341 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifyStarRatingsVisible
+2026-06-04 12:39:25.341 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifyStarRatingsVisible
+2026-06-04 12:39:25.342 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: verifyTotalResultsCountText
+2026-06-04 12:39:25.343 [TestNG-test=All Tests-4] WARN  utils.LoggerUtils - Test skipped: verifyTotalResultsCountText
+2026-06-04 12:39:25.347 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: searchFromCategory
+2026-06-04 12:39:25.348 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Test failed: searchFromCategory
+2026-06-04 12:39:25.349 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+2026-06-04 12:39:25.350 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Test failed: searchFromCategory
+2026-06-04 12:39:25.350 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:39:25.353 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyPageTitleAfterSearch
+2026-06-04 12:39:25.355 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Test failed: verifyPageTitleAfterSearch
+2026-06-04 12:39:25.355 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "pages.HomePage.getPageTitle()" because "this.homePage" is null
+2026-06-04 12:39:25.356 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Test failed: verifyPageTitleAfterSearch
+2026-06-04 12:39:25.356 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:39:25.903 [main] INFO  utils.LoggerUtils - Extent Report generated
+2026-06-04 12:39:25.904 [main] INFO  utils.LoggerUtils - Test context finished: All Tests
+2026-06-04 12:39:26.151 [main] INFO  utils.LoggerUtils - Test suite ended - Driver quit
+2026-06-04 12:48:12.682 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 12:48:12.689 [main] INFO  utils.LoggerUtils - Test context started: All Tests
+2026-06-04 12:48:12.845 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_124812.html
+2026-06-04 12:48:12.872 [TestNG-test=All Tests-1] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 12:48:12.872 [TestNG-test=All Tests-1] ERROR utils.LoggerUtils - Failure reason: java.lang.RuntimeException: org.apache.poi.EmptyFileException: The supplied file was empty (zero bytes long)
+2026-06-04 12:48:18.017 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:48:18.017 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:48:18.017 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Test started: clearAllFilters
+2026-06-04 12:48:18.375 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 12:48:18.375 [TestNG-test=All Tests-2] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 12:48:38.966 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Test failed: clearAllFilters
+2026-06-04 12:48:38.966 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //a[contains(@aria-label,'Clear')] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62744}, goog:processID: 22404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62744/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 084d3f7da167ed121bc8725d1e076bcf
+2026-06-04 12:48:38.966 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Test failed: clearAllFilters
+2026-06-04 12:48:38.966 [TestNG-test=All Tests-2] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:48:38.966 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Test started: browserBackAfterSearch
+2026-06-04 12:48:41.213 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:48:41.213 [TestNG-test=All Tests-3] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:48:53.391 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Test failed: browserBackAfterSearch
+2026-06-04 12:48:53.391 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"h2 a"}
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [084d3f7da167ed121bc8725d1e076bcf, findChildElement {id=f.838EC483DBEC69272870DC0C5EB51925.d.1BACDAA84724BBE8345727740402C789.e.3239, using=css selector, value=h2 a}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62744}, goog:processID: 22404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62744/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 084d3f7da167ed121bc8725d1e076bcf
+2026-06-04 12:48:53.395 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Test failed: browserBackAfterSearch
+2026-06-04 12:48:53.395 [TestNG-test=All Tests-3] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:48:57.263 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:48:57.275 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:48:57.276 [TestNG-test=All Tests-4] INFO  utils.LoggerUtils - Test started: openFirstProduct
+2026-06-04 12:49:07.326 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Test failed: openFirstProduct
+2026-06-04 12:49:07.326 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"h2 a"}
+  (Session info: chrome=148.0.7778.217)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [084d3f7da167ed121bc8725d1e076bcf, findChildElement {id=f.838EC483DBEC69272870DC0C5EB51925.d.062083CAE8A92B0053F809765C3F04FA.e.6547, using=css selector, value=h2 a}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62744}, goog:processID: 22404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62744/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 084d3f7da167ed121bc8725d1e076bcf
+2026-06-04 12:49:07.328 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Test failed: openFirstProduct
+2026-06-04 12:49:07.328 [TestNG-test=All Tests-4] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:49:07.328 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: searchCaseInsensitive
+2026-06-04 12:49:10.753 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'MIXER' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:10.756 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: MIXER
+2026-06-04 12:49:10.773 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: searchCaseInsensitive
+2026-06-04 12:49:10.774 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyAutocomplete
+2026-06-04 12:49:12.411 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mix' into: By.id: twotabsearchtextbox
+2026-06-04 12:49:12.958 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: verifyAutocomplete
+2026-06-04 12:49:12.958 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyHomePageLoads
+2026-06-04 12:49:12.990 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: verifyHomePageLoads
+2026-06-04 12:49:12.990 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: searchMixerGrinder
+2026-06-04 12:49:16.486 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'mixer grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:16.486 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: mixer grinder
+2026-06-04 12:49:16.496 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: searchMixerGrinder
+2026-06-04 12:49:20.119 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:20.119 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:49:20.120 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: navigateBackToPage1
+2026-06-04 12:49:20.283 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Clicked on: By.cssSelector: a[aria-label*='Go to page 2']
+2026-06-04 12:49:20.284 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Navigated to page 2
+2026-06-04 12:49:22.994 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Clicked on: By.cssSelector: a[aria-label*='Go to page 1']
+2026-06-04 12:49:22.994 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Navigated to page 1
+2026-06-04 12:49:23.752 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: navigateBackToPage1
+2026-06-04 12:49:28.033 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:28.033 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:49:28.033 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: navigateToPage2
+2026-06-04 12:49:28.201 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Clicked on: By.cssSelector: a[aria-label*='Go to page 2']
+2026-06-04 12:49:28.201 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Navigated to page 2
+2026-06-04 12:49:28.222 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: navigateToPage2
+2026-06-04 12:49:32.384 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:32.386 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:49:32.386 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyPaginationLinksExist
+2026-06-04 12:49:32.429 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: verifyPaginationLinksExist
+2026-06-04 12:49:36.095 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:36.095 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:49:36.096 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyPricesDisplayed
+2026-06-04 12:49:36.670 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: verifyPricesDisplayed
+2026-06-04 12:49:39.865 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:39.865 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:49:39.865 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 12:49:40.187 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test passed: verifyProductImagesLoad
+2026-06-04 12:49:43.740 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:49:43.740 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:49:43.740 [TestNG-test=All Tests-5] INFO  utils.LoggerUtils - Test started: verifyProductNamesRelevant
+2026-06-04 12:49:53.770 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Test failed: verifyProductNamesRelevant
+2026-06-04 12:49:53.786 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: No product titles found expected [false] but found [true]
+2026-06-04 12:49:53.786 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Test failed: verifyProductNamesRelevant
+2026-06-04 12:49:53.786 [TestNG-test=All Tests-5] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:49:53.786 [TestNG-test=All Tests-6] INFO  utils.LoggerUtils - Test started: searchFromCategory
+2026-06-04 12:50:10.535 [TestNG-test=All Tests-6] ERROR utils.LoggerUtils - Test failed: searchFromCategory
+2026-06-04 12:50:10.536 [TestNG-test=All Tests-6] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: searchDropdownBox (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62744}, goog:processID: 22404, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62744/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 084d3f7da167ed121bc8725d1e076bcf
+2026-06-04 12:50:10.537 [TestNG-test=All Tests-6] ERROR utils.LoggerUtils - Test failed: searchFromCategory
+2026-06-04 12:50:10.537 [TestNG-test=All Tests-6] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:50:10.538 [TestNG-test=All Tests-7] INFO  utils.LoggerUtils - Test started: verifyPageTitleAfterSearch
+2026-06-04 12:50:10.541 [TestNG-test=All Tests-7] ERROR utils.LoggerUtils - Test failed: verifyPageTitleAfterSearch
+2026-06-04 12:50:10.541 [TestNG-test=All Tests-7] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Page title does not contain 'Mixer' expected [true] but found [false]
+2026-06-04 12:50:10.541 [TestNG-test=All Tests-7] ERROR utils.LoggerUtils - Test failed: verifyPageTitleAfterSearch
+2026-06-04 12:50:10.541 [TestNG-test=All Tests-7] ERROR utils.LoggerUtils - Failure reason: java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.TakesScreenshot.getScreenshotAs(org.openqa.selenium.OutputType)" because the return value of "utils.DriverFactory.getDriver()" is null
+2026-06-04 12:50:10.828 [main] INFO  utils.LoggerUtils - Extent Report generated
+2026-06-04 12:50:10.828 [main] INFO  utils.LoggerUtils - Test context finished: All Tests
+2026-06-04 12:50:11.094 [main] INFO  utils.LoggerUtils - Test suite ended - Driver quit
+2026-06-04 12:57:06.902 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 12:57:06.911 [main] INFO  utils.LoggerUtils - Test context started: All Tests
+2026-06-04 12:57:07.102 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_125706.html
+2026-06-04 12:57:07.128 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 12:57:07.129 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.RuntimeException: java.lang.RuntimeException: Failed to read Excel file: src/test/resources/testdata/MixerSearchData.xlsx
+2026-06-04 12:57:08.593 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_125707.png
+2026-06-04 12:57:08.593 [main] ERROR utils.LoggerUtils - Test failed: ddtSearchMultipleKeywords
+2026-06-04 12:57:08.593 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.RuntimeException: java.lang.RuntimeException: Failed to read Excel file: src/test/resources/testdata/MixerSearchData.xlsx
+2026-06-04 12:57:08.974 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSearchMultipleKeywords_20260604_125708.png
+2026-06-04 12:57:08.977 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 12:57:08.977 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.RuntimeException: java.lang.RuntimeException: Failed to read Excel file: src/test/resources/testdata/MixerSearchData.xlsx
+2026-06-04 12:57:09.288 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_125708.png
+2026-06-04 12:57:14.186 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 12:57:14.186 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 12:57:14.199 [main] INFO  utils.LoggerUtils - Test started: clearAllFilters
+2026-06-04 12:57:14.442 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 12:57:14.442 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:03:33.990 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 13:03:33.998 [main] INFO  utils.LoggerUtils - Test context started: All Tests
+2026-06-04 13:03:34.153 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_130333.html
+2026-06-04 13:03:34.934 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:03:39.236 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:03:39.236 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:03:59.886 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:03:59.886 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:04:00.016 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_130359.png
+2026-06-04 13:04:00.018 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:04:03.159 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:04:03.159 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:04:23.812 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:04:23.812 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:04:23.969 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_130423.png
+2026-06-04 13:04:23.971 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:04:28.059 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:04:28.059 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:04:48.687 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:04:48.687 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:04:48.775 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_130448.png
+2026-06-04 13:04:48.807 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:04:52.636 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:04:52.636 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:04:52.663 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:04:52.663 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:04:56.447 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:04:56.447 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:04:56.458 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:04:56.458 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:04:59.861 [main] INFO  utils.LoggerUtils - Typed 'xyz123nonexistent' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:04:59.861 [main] INFO  utils.LoggerUtils - Searched for: xyz123nonexistent
+2026-06-04 13:05:20.473 [main] ERROR utils.LoggerUtils - Test failed: ddtSearchMultipleKeywords
+2026-06-04 13:05:20.473 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Expected negative/no results for: xyz123nonexistent expected [true] but found [false]
+2026-06-04 13:05:20.627 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSearchMultipleKeywords_20260604_130520.png
+2026-06-04 13:05:20.654 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:05:24.829 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:05:24.829 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:05:35.010 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:05:35.010 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Price: Low to High
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:05:35.103 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_130535.png
+2026-06-04 13:05:35.104 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:05:39.181 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:05:39.181 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:05:49.399 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:05:49.400 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Price: High to Low
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:05:49.501 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_130549.png
+2026-06-04 13:05:49.502 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:05:53.538 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:05:53.538 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:06:03.838 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:06:03.838 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Avg. Customer Review
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:06:03.938 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_130603.png
+2026-06-04 13:06:08.287 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:06:08.287 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:06:08.288 [main] INFO  utils.LoggerUtils - Test started: clearAllFilters
+2026-06-04 13:06:08.751 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:06:08.751 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:06:29.381 [main] ERROR utils.LoggerUtils - Test failed: clearAllFilters
+2026-06-04 13:06:29.381 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.cssSelector: a[aria-label*='Clear'], a[aria-label*='clear'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:06:30.427 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\clearAllFilters_20260604_130629.png
+2026-06-04 13:06:41.209 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:06:41.209 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:06:41.210 [main] INFO  utils.LoggerUtils - Test started: combineFilterAndSort
+2026-06-04 13:06:43.273 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:06:43.273 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:06:43.710 [main] INFO  utils.LoggerUtils - Selected value 'price-asc-rank' from: By.id: s-result-sort-select
+2026-06-04 13:06:43.711 [main] INFO  utils.LoggerUtils - Sorted by: price-asc-rank
+2026-06-04 13:06:45.223 [main] INFO  utils.LoggerUtils - Test passed: combineFilterAndSort
+2026-06-04 13:06:51.441 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:06:51.441 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:06:51.442 [main] INFO  utils.LoggerUtils - Test started: filterByBrandPhilips
+2026-06-04 13:06:59.105 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Philips')]/ancestor::a
+2026-06-04 13:06:59.105 [main] INFO  utils.LoggerUtils - Filtered by brand: Philips
+2026-06-04 13:06:59.129 [main] INFO  utils.LoggerUtils - Test passed: filterByBrandPhilips
+2026-06-04 13:07:05.296 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:07:05.297 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:07:05.297 [main] INFO  utils.LoggerUtils - Test started: filterByBrandPrestige
+2026-06-04 13:07:13.174 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:07:13.174 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:07:13.211 [main] INFO  utils.LoggerUtils - Test passed: filterByBrandPrestige
+2026-06-04 13:07:18.775 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:07:18.775 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:07:18.776 [main] INFO  utils.LoggerUtils - Test started: filterByPrice
+2026-06-04 13:07:39.347 [main] ERROR utils.LoggerUtils - Test failed: filterByPrice
+2026-06-04 13:07:39.347 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:07:40.126 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\filterByPrice_20260604_130739.png
+2026-06-04 13:07:51.408 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:07:51.408 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:07:51.409 [main] INFO  utils.LoggerUtils - Test started: filterByStarRating
+2026-06-04 13:08:12.052 [main] ERROR utils.LoggerUtils - Test failed: filterByStarRating
+2026-06-04 13:08:12.053 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //section[@aria-label='4 Stars & Up']//a (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:08:12.373 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\filterByStarRating_20260604_130812.png
+2026-06-04 13:08:22.962 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:08:22.962 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:08:22.963 [main] INFO  utils.LoggerUtils - Test started: sortByAvgCustomerReview
+2026-06-04 13:08:24.687 [main] INFO  utils.LoggerUtils - Selected value 'review-rank' from: By.id: s-result-sort-select
+2026-06-04 13:08:24.687 [main] INFO  utils.LoggerUtils - Sorted by: review-rank
+2026-06-04 13:08:27.549 [main] INFO  utils.LoggerUtils - Test passed: sortByAvgCustomerReview
+2026-06-04 13:08:36.892 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:08:36.892 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:08:36.892 [main] INFO  utils.LoggerUtils - Test started: sortByNewestArrivals
+2026-06-04 13:08:38.581 [main] INFO  utils.LoggerUtils - Selected value 'date-desc-rank' from: By.id: s-result-sort-select
+2026-06-04 13:08:38.581 [main] INFO  utils.LoggerUtils - Sorted by: date-desc-rank
+2026-06-04 13:08:39.988 [main] INFO  utils.LoggerUtils - Test passed: sortByNewestArrivals
+2026-06-04 13:08:50.150 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:08:50.150 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:08:50.150 [main] INFO  utils.LoggerUtils - Test started: sortPriceHighToLow
+2026-06-04 13:08:52.189 [main] INFO  utils.LoggerUtils - Selected value 'price-desc-rank' from: By.id: s-result-sort-select
+2026-06-04 13:08:52.190 [main] INFO  utils.LoggerUtils - Sorted by: price-desc-rank
+2026-06-04 13:08:54.587 [main] INFO  utils.LoggerUtils - Test passed: sortPriceHighToLow
+2026-06-04 13:09:06.923 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:09:06.923 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:09:06.925 [main] INFO  utils.LoggerUtils - Test started: sortPriceLowToHigh
+2026-06-04 13:09:08.228 [main] INFO  utils.LoggerUtils - Selected value 'price-asc-rank' from: By.id: s-result-sort-select
+2026-06-04 13:09:08.230 [main] INFO  utils.LoggerUtils - Sorted by: price-asc-rank
+2026-06-04 13:09:10.588 [main] INFO  utils.LoggerUtils - Test passed: sortPriceLowToHigh
+2026-06-04 13:09:10.592 [main] INFO  utils.LoggerUtils - Test started: browserBackAfterSearch
+2026-06-04 13:09:19.791 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:09:19.791 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:09:31.075 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:09:35.510 [main] INFO  utils.LoggerUtils - Navigated back
+2026-06-04 13:09:35.527 [main] INFO  utils.LoggerUtils - Test passed: browserBackAfterSearch
+2026-06-04 13:09:35.535 [main] INFO  utils.LoggerUtils - Test started: closeBrowserMidTest
+2026-06-04 13:09:35.535 [main] INFO  utils.LoggerUtils - Test passed: closeBrowserMidTest
+2026-06-04 13:09:35.540 [main] INFO  utils.LoggerUtils - Test started: refreshMidSearch
+2026-06-04 13:09:39.805 [main] INFO  utils.LoggerUtils - Typed 'Mixer' into: By.id: twotabsearchtextbox
+2026-06-04 13:09:43.702 [main] INFO  utils.LoggerUtils - Page refreshed
+2026-06-04 13:09:43.938 [main] INFO  utils.LoggerUtils - Test passed: refreshMidSearch
+2026-06-04 13:09:43.951 [main] INFO  utils.LoggerUtils - Test started: searchMisspelled
+2026-06-04 13:09:48.462 [main] INFO  utils.LoggerUtils - Typed 'Mxier' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:09:48.462 [main] INFO  utils.LoggerUtils - Searched for: Mxier
+2026-06-04 13:10:09.119 [main] INFO  utils.LoggerUtils - Test passed: searchMisspelled
+2026-06-04 13:10:09.119 [main] INFO  utils.LoggerUtils - Test started: searchNonExistentProduct
+2026-06-04 13:10:14.664 [main] INFO  utils.LoggerUtils - Typed 'XYZ_NOTEXIST_ABC123' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:10:14.665 [main] INFO  utils.LoggerUtils - Searched for: XYZ_NOTEXIST_ABC123
+2026-06-04 13:10:35.330 [main] ERROR utils.LoggerUtils - Test failed: searchNonExistentProduct
+2026-06-04 13:10:35.332 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: No results message should be shown for non-existent product expected [true] but found [false]
+2026-06-04 13:10:36.390 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\searchNonExistentProduct_20260604_131035.png
+2026-06-04 13:10:36.390 [main] INFO  utils.LoggerUtils - Test started: searchWithEmptyInput
+2026-06-04 13:10:41.915 [main] INFO  utils.LoggerUtils - Typed '' into: By.id: twotabsearchtextbox
+2026-06-04 13:10:47.260 [main] INFO  utils.LoggerUtils - Clicked on: By.id: nav-search-submit-button
+2026-06-04 13:10:47.584 [main] INFO  utils.LoggerUtils - Test passed: searchWithEmptyInput
+2026-06-04 13:10:47.584 [main] INFO  utils.LoggerUtils - Test started: searchWithHtmlTags
+2026-06-04 13:10:55.242 [main] INFO  utils.LoggerUtils - Typed '<script>alert(1)</script>' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:10:55.242 [main] INFO  utils.LoggerUtils - Searched for: <script>alert(1)</script>
+2026-06-04 13:10:55.292 [main] INFO  utils.LoggerUtils - Test passed: searchWithHtmlTags
+2026-06-04 13:10:55.292 [main] INFO  utils.LoggerUtils - Test started: searchWithLongInput
+2026-06-04 13:11:07.486 [main] INFO  utils.LoggerUtils - Typed 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:11:07.486 [main] INFO  utils.LoggerUtils - Searched for: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+2026-06-04 13:11:07.635 [main] INFO  utils.LoggerUtils - Test passed: searchWithLongInput
+2026-06-04 13:11:07.640 [main] INFO  utils.LoggerUtils - Test started: searchWithOnlyNumbers
+2026-06-04 13:11:18.050 [main] INFO  utils.LoggerUtils - Typed '12345' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:11:18.052 [main] INFO  utils.LoggerUtils - Searched for: 12345
+2026-06-04 13:11:18.256 [main] INFO  utils.LoggerUtils - Test passed: searchWithOnlyNumbers
+2026-06-04 13:11:18.256 [main] INFO  utils.LoggerUtils - Test started: searchWithSingleSpace
+2026-06-04 13:11:22.861 [main] INFO  utils.LoggerUtils - Typed ' ' into: By.id: twotabsearchtextbox
+2026-06-04 13:11:27.097 [main] INFO  utils.LoggerUtils - Clicked on: By.id: nav-search-submit-button
+2026-06-04 13:11:27.355 [main] INFO  utils.LoggerUtils - Test passed: searchWithSingleSpace
+2026-06-04 13:11:27.355 [main] INFO  utils.LoggerUtils - Test started: searchWithSpecialCharacters
+2026-06-04 13:11:35.670 [main] INFO  utils.LoggerUtils - Typed '@#$%^&' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:11:35.670 [main] INFO  utils.LoggerUtils - Searched for: @#$%^&
+2026-06-04 13:11:35.726 [main] INFO  utils.LoggerUtils - Test passed: searchWithSpecialCharacters
+2026-06-04 13:11:35.726 [main] INFO  utils.LoggerUtils - Test started: searchWithSqlInjection
+2026-06-04 13:11:44.477 [main] INFO  utils.LoggerUtils - Typed '' OR '1'='1' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:11:44.477 [main] INFO  utils.LoggerUtils - Searched for: ' OR '1'='1
+2026-06-04 13:11:44.620 [main] INFO  utils.LoggerUtils - Test passed: searchWithSqlInjection
+2026-06-04 13:11:55.695 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:11:55.695 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:11:55.697 [main] INFO  utils.LoggerUtils - Test started: openFirstProduct
+2026-06-04 13:12:07.393 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:12:28.020 [main] ERROR utils.LoggerUtils - Test failed: openFirstProduct
+2026-06-04 13:12:28.022 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: productTitle (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61325}, goog:processID: 26996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61325/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f00caa0c0a905f544f1bb9b82b54253
+2026-06-04 13:12:28.619 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\openFirstProduct_20260604_131228.png
+2026-06-04 13:12:39.436 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:12:39.436 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:12:39.436 [main] INFO  utils.LoggerUtils - Test started: verifyAddToCartButton
+2026-06-04 13:12:50.779 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:13:11.429 [main] ERROR utils.LoggerUtils - Test failed: verifyAddToCartButton
+2026-06-04 13:13:11.429 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Add to Cart button not visible expected [true] but found [false]
+2026-06-04 13:13:12.067 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyAddToCartButton_20260604_131311.png
+2026-06-04 13:13:23.397 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:13:23.397 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:13:23.399 [main] INFO  utils.LoggerUtils - Test started: verifyBreadcrumbNavigation
+2026-06-04 13:13:34.692 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:13:55.343 [main] ERROR utils.LoggerUtils - Test failed: verifyBreadcrumbNavigation
+2026-06-04 13:13:55.343 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Breadcrumb not displayed expected [true] but found [false]
+2026-06-04 13:13:55.914 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyBreadcrumbNavigation_20260604_131355.png
+2026-06-04 13:14:06.080 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:14:06.080 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:14:06.081 [main] INFO  utils.LoggerUtils - Test started: verifyCustomerReviewsSection
+2026-06-04 13:14:17.540 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:14:38.167 [main] ERROR utils.LoggerUtils - Test failed: verifyCustomerReviewsSection
+2026-06-04 13:14:38.167 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Customer reviews not visible expected [true] but found [false]
+2026-06-04 13:14:38.700 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyCustomerReviewsSection_20260604_131438.png
+2026-06-04 13:14:49.170 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:14:49.170 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:14:49.174 [main] INFO  utils.LoggerUtils - Test started: verifyPriceOnProductPage
+2026-06-04 13:15:00.705 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:15:00.837 [main] INFO  utils.LoggerUtils - Test passed: verifyPriceOnProductPage
+2026-06-04 13:15:06.464 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:15:06.464 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:15:06.466 [main] INFO  utils.LoggerUtils - Test started: verifyProductDescription
+2026-06-04 13:15:27.808 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 13:15:27.836 [main] INFO  utils.LoggerUtils - Test context started: All Tests
+2026-06-04 13:15:28.597 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_131527.html
+2026-06-04 13:15:31.230 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:15:37.005 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:15:37.005 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:15:57.714 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:15:57.715 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:15:58.091 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_131557.png
+2026-06-04 13:15:58.098 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:16:08.409 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:16:08.409 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:16:29.088 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:16:29.089 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:16:29.476 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_131629.png
+2026-06-04 13:16:29.480 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:16:40.647 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:16:40.648 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:17:01.291 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:17:01.291 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:17:01.692 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_131701.png
+2026-06-04 13:17:01.695 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:17:12.142 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:17:12.142 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:17:32.784 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:17:32.784 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:17:33.106 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_131732.png
+2026-06-04 13:17:33.110 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:17:42.217 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:17:42.218 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:18:02.827 [main] ERROR utils.LoggerUtils - Test failed: ddtFilterByPriceRanges
+2026-06-04 13:18:02.829 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:18:03.248 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtFilterByPriceRanges_20260604_131802.png
+2026-06-04 13:18:03.256 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyResults
+2026-06-04 13:18:13.113 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:18:13.114 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:18:22.547 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:18:22.547 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:18:30.642 [main] INFO  utils.LoggerUtils - Typed 'Mixer Grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:18:30.642 [main] INFO  utils.LoggerUtils - Searched for: Mixer Grinder
+2026-06-04 13:18:37.836 [main] INFO  utils.LoggerUtils - Typed 'xyz123nonexistent' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:18:37.836 [main] INFO  utils.LoggerUtils - Searched for: xyz123nonexistent
+2026-06-04 13:18:58.618 [main] ERROR utils.LoggerUtils - Test failed: ddtSearchAndVerifyResults
+2026-06-04 13:18:58.618 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Expected no results for: xyz123nonexistent expected [true] but found [false]
+2026-06-04 13:18:59.287 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSearchAndVerifyResults_20260604_131858.png
+2026-06-04 13:18:59.378 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:19:09.074 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:19:09.074 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:19:09.278 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:19:09.279 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:19:18.838 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:19:18.838 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:19:19.004 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:19:19.004 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:19:26.649 [main] INFO  utils.LoggerUtils - Typed 'Mixer Grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:19:26.650 [main] INFO  utils.LoggerUtils - Searched for: Mixer Grinder
+2026-06-04 13:19:26.842 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:19:26.844 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:19:32.961 [main] INFO  utils.LoggerUtils - Typed 'xyz123nonexistent' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:19:32.961 [main] INFO  utils.LoggerUtils - Searched for: xyz123nonexistent
+2026-06-04 13:19:53.618 [main] ERROR utils.LoggerUtils - Test failed: ddtSearchMultipleKeywords
+2026-06-04 13:19:53.618 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Expected negative/no results for: xyz123nonexistent expected [true] but found [false]
+2026-06-04 13:19:54.221 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSearchMultipleKeywords_20260604_131953.png
+2026-06-04 13:19:54.224 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:20:03.913 [main] INFO  utils.LoggerUtils - Typed 'Hand Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:20:03.914 [main] INFO  utils.LoggerUtils - Searched for: Hand Blender
+2026-06-04 13:20:04.092 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:20:04.118 [main] INFO  utils.LoggerUtils - Test started: ddtSearchWithBrandFilter
+2026-06-04 13:20:12.520 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:20:12.521 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:20:14.565 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:20:14.566 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:20:14.603 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchWithBrandFilter
+2026-06-04 13:20:14.604 [main] INFO  utils.LoggerUtils - Test started: ddtSearchWithBrandFilter
+2026-06-04 13:20:19.351 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:20:19.351 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:20:39.946 [main] ERROR utils.LoggerUtils - Test failed: ddtSearchWithBrandFilter
+2026-06-04 13:20:39.946 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[contains(text(),'Philips')]/ancestor::a (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:20:40.674 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSearchWithBrandFilter_20260604_132039.png
+2026-06-04 13:20:40.680 [main] INFO  utils.LoggerUtils - Test started: ddtSearchWithBrandFilter
+2026-06-04 13:20:49.614 [main] INFO  utils.LoggerUtils - Typed 'Mixer Grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:20:49.614 [main] INFO  utils.LoggerUtils - Searched for: Mixer Grinder
+2026-06-04 13:20:51.241 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Bajaj')]/ancestor::a
+2026-06-04 13:20:51.241 [main] INFO  utils.LoggerUtils - Filtered by brand: Bajaj
+2026-06-04 13:20:51.361 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchWithBrandFilter
+2026-06-04 13:20:51.362 [main] INFO  utils.LoggerUtils - Test started: ddtSearchWithBrandFilter
+2026-06-04 13:20:51.363 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchWithBrandFilter
+2026-06-04 13:20:51.363 [main] INFO  utils.LoggerUtils - Test started: ddtSearchWithBrandFilter
+2026-06-04 13:20:54.853 [main] INFO  utils.LoggerUtils - Typed 'Hand Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:20:54.854 [main] INFO  utils.LoggerUtils - Searched for: Hand Blender
+2026-06-04 13:21:15.431 [main] ERROR utils.LoggerUtils - Test failed: ddtSearchWithBrandFilter
+2026-06-04 13:21:15.432 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[contains(text(),'Inalsa')]/ancestor::a (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:21:16.128 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSearchWithBrandFilter_20260604_132115.png
+2026-06-04 13:21:16.167 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:21:26.205 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:21:26.207 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:21:37.389 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:21:37.389 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Price: Low to High
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:21:37.708 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_132137.png
+2026-06-04 13:21:37.708 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:21:47.160 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:21:47.160 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:21:58.029 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:21:58.029 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Price: High to Low
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:21:58.379 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_132158.png
+2026-06-04 13:21:58.379 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:22:08.688 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:22:08.688 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:22:20.141 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:22:20.141 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Avg. Customer Review
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:22:20.462 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_132220.png
+2026-06-04 13:22:20.464 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:22:30.110 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:22:30.110 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:22:41.291 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:22:41.291 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Newest Arrivals
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:22:41.624 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_132241.png
+2026-06-04 13:22:41.626 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:22:51.502 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:22:51.508 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:23:02.770 [main] ERROR utils.LoggerUtils - Test failed: ddtSortOptionsValidation
+2026-06-04 13:23:02.770 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.NoSuchElementException: Cannot locate option with value: Best Sellers
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: driver.version: unknown
+2026-06-04 13:23:03.111 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\ddtSortOptionsValidation_20260604_132302.png
+2026-06-04 13:23:14.024 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:23:14.024 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:23:14.024 [main] INFO  utils.LoggerUtils - Test started: combineFilterAndSort
+2026-06-04 13:23:17.518 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:23:17.518 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:23:18.041 [main] INFO  utils.LoggerUtils - Selected value 'price-asc-rank' from: By.id: s-result-sort-select
+2026-06-04 13:23:18.041 [main] INFO  utils.LoggerUtils - Sorted by: price-asc-rank
+2026-06-04 13:23:20.724 [main] INFO  utils.LoggerUtils - Test passed: combineFilterAndSort
+2026-06-04 13:23:25.784 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:23:25.784 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:23:25.785 [main] INFO  utils.LoggerUtils - Test started: filterByBrand
+2026-06-04 13:23:33.234 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:23:33.234 [main] INFO  utils.LoggerUtils - Filtered by brand: Prestige
+2026-06-04 13:23:33.270 [main] INFO  utils.LoggerUtils - Test passed: filterByBrand
+2026-06-04 13:23:38.885 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:23:38.885 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:23:38.893 [main] INFO  utils.LoggerUtils - Test started: filterByPrice
+2026-06-04 13:23:59.529 [main] ERROR utils.LoggerUtils - Test failed: filterByPrice
+2026-06-04 13:23:59.530 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: low-price (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:24:00.200 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\filterByPrice_20260604_132359.png
+2026-06-04 13:24:10.175 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:24:10.175 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:24:10.176 [main] INFO  utils.LoggerUtils - Test started: filterByStarRating
+2026-06-04 13:24:30.846 [main] ERROR utils.LoggerUtils - Test failed: filterByStarRating
+2026-06-04 13:24:30.846 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //section[@aria-label='4 Stars & Up']//a (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:24:31.516 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\filterByStarRating_20260604_132430.png
+2026-06-04 13:24:41.434 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:24:41.434 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:24:41.435 [main] INFO  utils.LoggerUtils - Test started: sortPriceLowToHigh
+2026-06-04 13:24:42.661 [main] INFO  utils.LoggerUtils - Selected value 'price-asc-rank' from: By.id: s-result-sort-select
+2026-06-04 13:24:42.662 [main] INFO  utils.LoggerUtils - Sorted by: price-asc-rank
+2026-06-04 13:24:45.072 [main] INFO  utils.LoggerUtils - Test passed: sortPriceLowToHigh
+2026-06-04 13:24:45.074 [main] INFO  utils.LoggerUtils - Test started: searchNonExistentProduct
+2026-06-04 13:24:54.655 [main] INFO  utils.LoggerUtils - Typed 'XYZ_NOTEXIST_ABC123' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:24:54.656 [main] INFO  utils.LoggerUtils - Searched for: XYZ_NOTEXIST_ABC123
+2026-06-04 13:25:15.260 [main] ERROR utils.LoggerUtils - Test failed: searchNonExistentProduct
+2026-06-04 13:25:15.260 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: No results message should be shown for non-existent product expected [true] but found [false]
+2026-06-04 13:25:15.410 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\searchNonExistentProduct_20260604_132515.png
+2026-06-04 13:25:15.411 [main] INFO  utils.LoggerUtils - Test started: searchWithEmptyInput
+2026-06-04 13:25:17.207 [main] INFO  utils.LoggerUtils - Typed '' into: By.id: twotabsearchtextbox
+2026-06-04 13:25:19.226 [main] INFO  utils.LoggerUtils - Clicked on: By.id: nav-search-submit-button
+2026-06-04 13:25:19.279 [main] INFO  utils.LoggerUtils - Test passed: searchWithEmptyInput
+2026-06-04 13:25:19.279 [main] INFO  utils.LoggerUtils - Test started: searchWithHtmlTags
+2026-06-04 13:25:22.512 [main] INFO  utils.LoggerUtils - Typed '<script>alert(1)</script>' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:25:22.512 [main] INFO  utils.LoggerUtils - Searched for: <script>alert(1)</script>
+2026-06-04 13:25:22.517 [main] INFO  utils.LoggerUtils - Test passed: searchWithHtmlTags
+2026-06-04 13:25:22.517 [main] INFO  utils.LoggerUtils - Test started: searchWithSpecialCharacters
+2026-06-04 13:25:26.467 [main] INFO  utils.LoggerUtils - Typed '@#$%^&' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:25:26.467 [main] INFO  utils.LoggerUtils - Searched for: @#$%^&
+2026-06-04 13:25:26.472 [main] INFO  utils.LoggerUtils - Test passed: searchWithSpecialCharacters
+2026-06-04 13:25:26.473 [main] INFO  utils.LoggerUtils - Test started: searchWithSqlInjection
+2026-06-04 13:25:30.456 [main] INFO  utils.LoggerUtils - Typed '' OR '1'='1' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:25:30.456 [main] INFO  utils.LoggerUtils - Searched for: ' OR '1'='1
+2026-06-04 13:25:30.468 [main] INFO  utils.LoggerUtils - Test passed: searchWithSqlInjection
+2026-06-04 13:25:34.464 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:25:34.464 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:25:34.465 [main] INFO  utils.LoggerUtils - Test started: openFirstProduct
+2026-06-04 13:25:44.784 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:26:05.361 [main] ERROR utils.LoggerUtils - Test failed: openFirstProduct
+2026-06-04 13:26:05.361 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: productTitle (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:26:05.519 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\openFirstProduct_20260604_132605.png
+2026-06-04 13:26:09.644 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:26:09.644 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:26:09.644 [main] INFO  utils.LoggerUtils - Test started: verifyAddToCartButton
+2026-06-04 13:26:19.961 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:26:40.547 [main] ERROR utils.LoggerUtils - Test failed: verifyAddToCartButton
+2026-06-04 13:26:40.547 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Add to Cart button not visible expected [true] but found [false]
+2026-06-04 13:26:40.700 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyAddToCartButton_20260604_132640.png
+2026-06-04 13:26:44.533 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:26:44.533 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:26:44.534 [main] INFO  utils.LoggerUtils - Test started: verifyPriceOnProductPage
+2026-06-04 13:26:54.877 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:26:54.907 [main] INFO  utils.LoggerUtils - Test passed: verifyPriceOnProductPage
+2026-06-04 13:26:56.789 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:26:56.789 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:26:56.790 [main] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 13:27:07.274 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:27:17.323 [main] ERROR utils.LoggerUtils - Test failed: verifyProductImagesLoad
+2026-06-04 13:27:17.324 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Product images not loaded expected [true] but found [false]
+2026-06-04 13:27:17.492 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyProductImagesLoad_20260604_132717.png
+2026-06-04 13:27:21.150 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:27:21.150 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:27:21.151 [main] INFO  utils.LoggerUtils - Test started: verifyProductTitle
+2026-06-04 13:27:31.497 [main] INFO  utils.LoggerUtils - Opened first product
+2026-06-04 13:27:52.077 [main] ERROR utils.LoggerUtils - Test failed: verifyProductTitle
+2026-06-04 13:27:52.077 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: productTitle (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50389}, goog:processID: 23772, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50389/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4b182063c57b79821a2cac6cddc4037f
+2026-06-04 13:27:52.216 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyProductTitle_20260604_132752.png
+2026-06-04 13:27:52.216 [main] INFO  utils.LoggerUtils - Test started: verifyHomePageLoads
+2026-06-04 13:27:52.263 [main] INFO  utils.LoggerUtils - Test passed: verifyHomePageLoads
+2026-06-04 13:27:52.263 [main] INFO  utils.LoggerUtils - Test started: searchMixerViaClick
+2026-06-04 13:27:52.392 [main] INFO  utils.LoggerUtils - Typed 'Mixer' into: By.id: twotabsearchtextbox
+2026-06-04 13:27:54.625 [main] INFO  utils.LoggerUtils - Clicked on: By.id: nav-search-submit-button
+2026-06-04 13:27:54.649 [main] INFO  utils.LoggerUtils - Test passed: searchMixerViaClick
+2026-06-04 13:27:54.649 [main] INFO  utils.LoggerUtils - Test started: searchMixerViaEnter
+2026-06-04 13:27:59.315 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:27:59.315 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:27:59.352 [main] INFO  utils.LoggerUtils - Test passed: searchMixerViaEnter
+2026-06-04 13:27:59.352 [main] INFO  utils.LoggerUtils - Test started: verifyPageTitleAfterSearch
+2026-06-04 13:27:59.376 [main] INFO  utils.LoggerUtils - Test passed: verifyPageTitleAfterSearch
+2026-06-04 13:27:59.377 [main] INFO  utils.LoggerUtils - Test started: verifyUrlAfterSearch
+2026-06-04 13:27:59.423 [main] ERROR utils.LoggerUtils - Test failed: verifyUrlAfterSearch
+2026-06-04 13:27:59.423 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: URL does not contain search keyword expected [true] but found [false]
+2026-06-04 13:27:59.626 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyUrlAfterSearch_20260604_132759.png
+2026-06-04 13:28:04.501 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:28:04.502 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:28:04.502 [main] INFO  utils.LoggerUtils - Test started: verifyPaginationLinksExist
+2026-06-04 13:28:04.571 [main] INFO  utils.LoggerUtils - Test passed: verifyPaginationLinksExist
+2026-06-04 13:28:09.296 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:28:09.296 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:28:09.296 [main] INFO  utils.LoggerUtils - Test started: verifyPricesDisplayed
+2026-06-04 13:28:10.337 [main] ERROR utils.LoggerUtils - Test failed: verifyPricesDisplayed
+2026-06-04 13:28:10.337 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Some products don't show ₹ price expected [true] but found [false]
+2026-06-04 13:28:10.435 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyPricesDisplayed_20260604_132810.png
+2026-06-04 13:28:16.493 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:28:16.493 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:28:16.493 [main] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 13:28:17.050 [main] INFO  utils.LoggerUtils - Test passed: verifyProductImagesLoad
+2026-06-04 13:28:21.944 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:28:21.944 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:28:21.944 [main] INFO  utils.LoggerUtils - Test started: verifyProductNamesRelevant
+2026-06-04 13:28:31.955 [main] ERROR utils.LoggerUtils - Test failed: verifyProductNamesRelevant
+2026-06-04 13:28:31.955 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: No product titles found expected [false] but found [true]
+2026-06-04 13:28:32.065 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyProductNamesRelevant_20260604_132831.png
+2026-06-04 13:28:36.528 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:28:36.528 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:28:36.528 [main] INFO  utils.LoggerUtils - Test started: verifyStarRatingsVisible
+2026-06-04 13:28:36.557 [main] INFO  utils.LoggerUtils - Test passed: verifyStarRatingsVisible
+2026-06-04 13:28:36.841 [main] INFO  utils.LoggerUtils - Extent Report generated
+2026-06-04 13:28:36.841 [main] INFO  utils.LoggerUtils - Test context finished: All Tests
+2026-06-04 13:28:37.837 [main] INFO  utils.LoggerUtils - Test suite ended - Driver quit
+2026-06-04 13:36:26.719 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 13:36:26.719 [main] INFO  utils.LoggerUtils - Test context started: All Tests
+2026-06-04 13:36:26.938 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_133626.html
+2026-06-04 13:36:27.704 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:36:32.190 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:36:32.190 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:37:44.077 [main] INFO  utils.LoggerUtils - Test passed: ddtFilterByPriceRanges
+2026-06-04 13:37:44.078 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:37:48.521 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:37:48.521 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:39:00.432 [main] INFO  utils.LoggerUtils - Test passed: ddtFilterByPriceRanges
+2026-06-04 13:39:00.433 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:39:04.265 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:39:04.265 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:40:16.078 [main] INFO  utils.LoggerUtils - Test passed: ddtFilterByPriceRanges
+2026-06-04 13:40:16.079 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:40:20.244 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:40:20.244 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:41:32.039 [main] INFO  utils.LoggerUtils - Test passed: ddtFilterByPriceRanges
+2026-06-04 13:41:32.040 [main] INFO  utils.LoggerUtils - Test started: ddtFilterByPriceRanges
+2026-06-04 13:41:35.761 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:41:35.761 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:42:47.689 [main] INFO  utils.LoggerUtils - Test passed: ddtFilterByPriceRanges
+2026-06-04 13:42:47.710 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyPageLoad
+2026-06-04 13:42:51.268 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:42:51.269 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:42:51.285 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchAndVerifyPageLoad
+2026-06-04 13:42:51.285 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyPageLoad
+2026-06-04 13:42:55.540 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:42:55.540 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:42:55.563 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchAndVerifyPageLoad
+2026-06-04 13:42:55.563 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyPageLoad
+2026-06-04 13:43:00.002 [main] INFO  utils.LoggerUtils - Typed 'Mixer Grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:00.002 [main] INFO  utils.LoggerUtils - Searched for: Mixer Grinder
+2026-06-04 13:43:00.037 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchAndVerifyPageLoad
+2026-06-04 13:43:00.038 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyPageLoad
+2026-06-04 13:43:05.406 [main] INFO  utils.LoggerUtils - Typed 'xyz123nonexistent' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:05.406 [main] INFO  utils.LoggerUtils - Searched for: xyz123nonexistent
+2026-06-04 13:43:05.411 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchAndVerifyPageLoad
+2026-06-04 13:43:05.412 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyPageLoad
+2026-06-04 13:43:09.336 [main] INFO  utils.LoggerUtils - Typed 'Hand Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:09.336 [main] INFO  utils.LoggerUtils - Searched for: Hand Blender
+2026-06-04 13:43:09.352 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchAndVerifyPageLoad
+2026-06-04 13:43:09.353 [main] INFO  utils.LoggerUtils - Test started: ddtSearchAndVerifyResults
+2026-06-04 13:43:13.177 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:13.177 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:43:17.021 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:17.021 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:43:20.837 [main] INFO  utils.LoggerUtils - Typed 'Mixer Grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:20.837 [main] INFO  utils.LoggerUtils - Searched for: Mixer Grinder
+2026-06-04 13:43:24.143 [main] INFO  utils.LoggerUtils - Typed 'xyz123nonexistent' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:24.143 [main] INFO  utils.LoggerUtils - Searched for: xyz123nonexistent
+2026-06-04 13:43:27.710 [main] INFO  utils.LoggerUtils - Typed 'Hand Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:27.711 [main] INFO  utils.LoggerUtils - Searched for: Hand Blender
+2026-06-04 13:43:27.725 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchAndVerifyResults
+2026-06-04 13:43:27.743 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:43:31.603 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:31.603 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:43:31.679 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:43:31.680 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:43:35.501 [main] INFO  utils.LoggerUtils - Typed 'Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:35.501 [main] INFO  utils.LoggerUtils - Searched for: Blender
+2026-06-04 13:43:35.514 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:43:35.515 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:43:39.230 [main] INFO  utils.LoggerUtils - Typed 'Mixer Grinder' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:39.230 [main] INFO  utils.LoggerUtils - Searched for: Mixer Grinder
+2026-06-04 13:43:39.271 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:43:39.272 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:43:42.663 [main] INFO  utils.LoggerUtils - Typed 'xyz123nonexistent' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:42.663 [main] INFO  utils.LoggerUtils - Searched for: xyz123nonexistent
+2026-06-04 13:43:42.681 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:43:42.681 [main] INFO  utils.LoggerUtils - Test started: ddtSearchMultipleKeywords
+2026-06-04 13:43:46.316 [main] INFO  utils.LoggerUtils - Typed 'Hand Blender' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:46.317 [main] INFO  utils.LoggerUtils - Searched for: Hand Blender
+2026-06-04 13:43:46.355 [main] INFO  utils.LoggerUtils - Test passed: ddtSearchMultipleKeywords
+2026-06-04 13:43:46.371 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:43:50.305 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:50.305 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:43:50.608 [main] INFO  utils.LoggerUtils - Selected 'Price: Low to High' from: By.id: s-result-sort-select
+2026-06-04 13:43:51.575 [main] INFO  utils.LoggerUtils - Test passed: ddtSortOptionsValidation
+2026-06-04 13:43:51.576 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:43:55.600 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:43:55.600 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:43:55.916 [main] INFO  utils.LoggerUtils - Selected 'Price: High to Low' from: By.id: s-result-sort-select
+2026-06-04 13:43:56.850 [main] INFO  utils.LoggerUtils - Test passed: ddtSortOptionsValidation
+2026-06-04 13:43:56.851 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:44:00.863 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:44:00.863 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:44:01.078 [main] INFO  utils.LoggerUtils - Selected 'Avg. Customer Review' from: By.id: s-result-sort-select
+2026-06-04 13:44:01.944 [main] INFO  utils.LoggerUtils - Test passed: ddtSortOptionsValidation
+2026-06-04 13:44:01.944 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:44:05.404 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:44:05.404 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:44:05.658 [main] INFO  utils.LoggerUtils - Selected 'Newest Arrivals' from: By.id: s-result-sort-select
+2026-06-04 13:44:06.677 [main] INFO  utils.LoggerUtils - Test passed: ddtSortOptionsValidation
+2026-06-04 13:44:06.678 [main] INFO  utils.LoggerUtils - Test started: ddtSortOptionsValidation
+2026-06-04 13:44:10.596 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:44:10.597 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:44:10.885 [main] INFO  utils.LoggerUtils - Selected 'Best Sellers' from: By.id: s-result-sort-select
+2026-06-04 13:44:11.865 [main] INFO  utils.LoggerUtils - Test passed: ddtSortOptionsValidation
+2026-06-04 13:44:15.276 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:44:15.277 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:44:15.277 [main] INFO  utils.LoggerUtils - Test started: combineFilterAndSort
+2026-06-04 13:44:36.068 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:44:36.174 [main] INFO  utils.LoggerUtils - Selected 'Price: Low to High' from: By.id: s-result-sort-select
+2026-06-04 13:44:36.966 [main] INFO  utils.LoggerUtils - Test passed: combineFilterAndSort
+2026-06-04 13:44:39.155 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:44:39.155 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:44:39.155 [main] INFO  utils.LoggerUtils - Test started: filterByBrand
+2026-06-04 13:44:59.987 [main] INFO  utils.LoggerUtils - Clicked on: By.xpath: //span[contains(text(),'Prestige')]/ancestor::a
+2026-06-04 13:45:00.003 [main] INFO  utils.LoggerUtils - Test passed: filterByBrand
+2026-06-04 13:45:02.937 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:45:02.937 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:45:02.937 [main] INFO  utils.LoggerUtils - Test started: filterByPrice
+2026-06-04 13:46:15.603 [main] INFO  utils.LoggerUtils - Test passed: filterByPrice
+2026-06-04 13:46:17.787 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:46:17.787 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:46:17.787 [main] INFO  utils.LoggerUtils - Test started: filterByStarRating
+2026-06-04 13:46:58.987 [main] ERROR utils.LoggerUtils - Test failed: filterByStarRating
+2026-06-04 13:46:58.987 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //i[contains(@class,'a-star-small-4')]/ancestor::a (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.19'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.217, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: C:\Users\vigne\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63721}, goog:processID: 13716, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63721/devtoo..., se:cdpVersion: 148.0.7778.217, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 730141d15d9d9def6a0cd9eb292de67c
+2026-06-04 13:46:59.207 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\filterByStarRating_20260604_134658.png
+2026-06-04 13:47:03.373 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:03.373 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:47:03.373 [main] INFO  utils.LoggerUtils - Test started: sortPriceLowToHigh
+2026-06-04 13:47:03.742 [main] INFO  utils.LoggerUtils - Selected 'Price: Low to High' from: By.id: s-result-sort-select
+2026-06-04 13:47:04.422 [main] INFO  utils.LoggerUtils - Test passed: sortPriceLowToHigh
+2026-06-04 13:47:04.423 [main] INFO  utils.LoggerUtils - Test started: searchNonExistentProduct
+2026-06-04 13:47:08.133 [main] INFO  utils.LoggerUtils - Typed 'XYZ_NOTEXIST_ABC123' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:08.133 [main] INFO  utils.LoggerUtils - Searched for: XYZ_NOTEXIST_ABC123
+2026-06-04 13:47:08.144 [main] INFO  utils.LoggerUtils - Test passed: searchNonExistentProduct
+2026-06-04 13:47:08.145 [main] INFO  utils.LoggerUtils - Test started: searchWithEmptyInput
+2026-06-04 13:47:10.393 [main] INFO  utils.LoggerUtils - Typed '' into: By.id: twotabsearchtextbox
+2026-06-04 13:47:12.413 [main] INFO  utils.LoggerUtils - Clicked on: By.id: nav-search-submit-button
+2026-06-04 13:47:12.439 [main] INFO  utils.LoggerUtils - Test passed: searchWithEmptyInput
+2026-06-04 13:47:12.439 [main] INFO  utils.LoggerUtils - Test started: searchWithHtmlTags
+2026-06-04 13:47:16.059 [main] INFO  utils.LoggerUtils - Typed '<script>alert(1)</script>' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:16.060 [main] INFO  utils.LoggerUtils - Searched for: <script>alert(1)</script>
+2026-06-04 13:47:16.065 [main] INFO  utils.LoggerUtils - Test passed: searchWithHtmlTags
+2026-06-04 13:47:16.066 [main] INFO  utils.LoggerUtils - Test started: searchWithSpecialCharacters
+2026-06-04 13:47:19.415 [main] INFO  utils.LoggerUtils - Typed '@#$%^&' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:19.415 [main] INFO  utils.LoggerUtils - Searched for: @#$%^&
+2026-06-04 13:47:19.420 [main] INFO  utils.LoggerUtils - Test passed: searchWithSpecialCharacters
+2026-06-04 13:47:19.420 [main] INFO  utils.LoggerUtils - Test started: searchWithSqlInjection
+2026-06-04 13:47:23.046 [main] INFO  utils.LoggerUtils - Typed '' OR '1'='1' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:23.046 [main] INFO  utils.LoggerUtils - Searched for: ' OR '1'='1
+2026-06-04 13:47:23.051 [main] INFO  utils.LoggerUtils - Test passed: searchWithSqlInjection
+2026-06-04 13:47:26.954 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:26.955 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:47:26.955 [main] INFO  utils.LoggerUtils - Test started: openFirstProduct
+2026-06-04 13:47:37.404 [main] INFO  utils.LoggerUtils - Got text 'Prestige Apex 500 Watt Mixer Grinder with 3 Stainless Steel Jars | Super Efficient SS Blades | Black | 2Y Warranty | ISI Certified' from: By.id: productTitle
+2026-06-04 13:47:37.405 [main] INFO  utils.LoggerUtils - Test passed: openFirstProduct
+2026-06-04 13:47:41.719 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:47:41.719 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:47:41.719 [main] INFO  utils.LoggerUtils - Test started: verifyAddToCartButton
+2026-06-04 13:48:12.679 [main] ERROR utils.LoggerUtils - Test failed: verifyAddToCartButton
+2026-06-04 13:48:12.681 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Add to Cart button not visible expected [true] but found [false]
+2026-06-04 13:48:12.790 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyAddToCartButton_20260604_134812.png
+2026-06-04 13:48:17.154 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:48:17.154 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:48:17.155 [main] INFO  utils.LoggerUtils - Test started: verifyPriceOnProductPage
+2026-06-04 13:48:27.604 [main] INFO  utils.LoggerUtils - Test passed: verifyPriceOnProductPage
+2026-06-04 13:48:32.306 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:48:32.306 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:48:32.306 [main] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 13:48:53.475 [main] ERROR utils.LoggerUtils - Test failed: verifyProductImagesLoad
+2026-06-04 13:48:53.475 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Product images not loaded expected [true] but found [false]
+2026-06-04 13:48:53.597 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyProductImagesLoad_20260604_134853.png
+2026-06-04 13:48:58.025 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:48:58.025 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:48:58.026 [main] INFO  utils.LoggerUtils - Test started: verifyProductTitle
+2026-06-04 13:50:04.899 [main] ERROR utils.LoggerUtils - Test failed: verifyProductTitle
+2026-06-04 13:50:04.899 [main] ERROR utils.LoggerUtils - Failure reason: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for presence of element located by: By.id: productTitle (tried for 15 second(s) with 500 milliseconds interval)
+2026-06-04 13:50:05.011 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyProductTitle_20260604_135004.png
+2026-06-04 13:50:05.012 [main] INFO  utils.LoggerUtils - Test started: verifyHomePageLoads
+2026-06-04 13:50:05.042 [main] INFO  utils.LoggerUtils - Test passed: verifyHomePageLoads
+2026-06-04 13:50:05.043 [main] INFO  utils.LoggerUtils - Test started: searchMixerViaClick
+2026-06-04 13:50:05.164 [main] INFO  utils.LoggerUtils - Typed 'Mixer' into: By.id: twotabsearchtextbox
+2026-06-04 13:50:07.496 [main] INFO  utils.LoggerUtils - Clicked on: By.id: nav-search-submit-button
+2026-06-04 13:50:07.529 [main] INFO  utils.LoggerUtils - Test passed: searchMixerViaClick
+2026-06-04 13:50:07.530 [main] INFO  utils.LoggerUtils - Test started: searchMixerViaEnter
+2026-06-04 13:50:11.877 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:50:11.877 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:50:11.887 [main] INFO  utils.LoggerUtils - Test passed: searchMixerViaEnter
+2026-06-04 13:50:11.888 [main] INFO  utils.LoggerUtils - Test started: verifyPageTitleAfterSearch
+2026-06-04 13:50:11.893 [main] INFO  utils.LoggerUtils - Test passed: verifyPageTitleAfterSearch
+2026-06-04 13:50:11.894 [main] INFO  utils.LoggerUtils - Test started: verifyUrlAfterSearch
+2026-06-04 13:50:11.899 [main] INFO  utils.LoggerUtils - Test passed: verifyUrlAfterSearch
+2026-06-04 13:50:16.368 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:50:16.368 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:50:16.369 [main] INFO  utils.LoggerUtils - Test started: verifyPaginationLinksExist
+2026-06-04 13:50:16.427 [main] INFO  utils.LoggerUtils - Test passed: verifyPaginationLinksExist
+2026-06-04 13:50:20.499 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:50:20.499 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:50:20.501 [main] INFO  utils.LoggerUtils - Test started: verifyPricesDisplayed
+2026-06-04 13:50:21.631 [main] ERROR utils.LoggerUtils - Test failed: verifyPricesDisplayed
+2026-06-04 13:50:21.631 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: Some products don't show ₹ price expected [true] but found [false]
+2026-06-04 13:50:21.740 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyPricesDisplayed_20260604_135021.png
+2026-06-04 13:50:26.449 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:50:26.449 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:50:26.449 [main] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 13:50:26.828 [main] INFO  utils.LoggerUtils - Test passed: verifyProductImagesLoad
+2026-06-04 13:50:31.143 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:50:31.143 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:50:31.144 [main] INFO  utils.LoggerUtils - Test started: verifyProductNamesRelevant
+2026-06-04 13:50:41.218 [main] ERROR utils.LoggerUtils - Test failed: verifyProductNamesRelevant
+2026-06-04 13:50:41.218 [main] ERROR utils.LoggerUtils - Failure reason: java.lang.AssertionError: No product titles found expected [false] but found [true]
+2026-06-04 13:50:41.356 [main] INFO  utils.LoggerUtils - Screenshot saved: screenshots\verifyProductNamesRelevant_20260604_135041.png
+2026-06-04 13:50:45.395 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:50:45.395 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:50:45.396 [main] INFO  utils.LoggerUtils - Test started: verifyStarRatingsVisible
+2026-06-04 13:50:45.425 [main] INFO  utils.LoggerUtils - Test passed: verifyStarRatingsVisible
+2026-06-04 13:50:45.700 [main] INFO  utils.LoggerUtils - Extent Report generated
+2026-06-04 13:50:45.700 [main] INFO  utils.LoggerUtils - Test context finished: All Tests
+2026-06-04 13:50:46.031 [main] INFO  utils.LoggerUtils - Test suite ended - Driver quit
+2026-06-04 13:53:52.877 [main] INFO  utils.LoggerUtils - Test suite started - Browser: chrome
+2026-06-04 13:53:52.885 [main] INFO  utils.LoggerUtils - Test context started: amazon_hcl
+2026-06-04 13:53:53.135 [main] INFO  utils.LoggerUtils - Extent Report initialized: reports/ExtentReport_20260604_135352.html
+2026-06-04 13:53:58.291 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:53:58.291 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:53:58.296 [main] INFO  utils.LoggerUtils - Test started: verifyPaginationLinksExist
+2026-06-04 13:53:58.422 [main] INFO  utils.LoggerUtils - Test passed: verifyPaginationLinksExist
+2026-06-04 13:54:01.761 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:54:01.762 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:54:01.762 [main] INFO  utils.LoggerUtils - Test started: verifyProductImagesLoad
+2026-06-04 13:54:02.240 [main] INFO  utils.LoggerUtils - Test passed: verifyProductImagesLoad
+2026-06-04 13:54:05.919 [main] INFO  utils.LoggerUtils - Typed 'Mixer' and pressed Enter in: By.id: twotabsearchtextbox
+2026-06-04 13:54:05.919 [main] INFO  utils.LoggerUtils - Searched for: Mixer
+2026-06-04 13:54:05.919 [main] INFO  utils.LoggerUtils - Test started: verifyStarRatingsVisible
+2026-06-04 13:54:05.944 [main] INFO  utils.LoggerUtils - Test passed: verifyStarRatingsVisible
+2026-06-04 13:54:06.216 [main] INFO  utils.LoggerUtils - Extent Report generated
+2026-06-04 13:54:06.216 [main] INFO  utils.LoggerUtils - Test context finished: amazon_hcl
+2026-06-04 13:54:06.439 [main] INFO  utils.LoggerUtils - Test suite ended - Driver quit
